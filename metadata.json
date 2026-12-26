@@ -1,0 +1,6 @@
+{
+  "name": "ShortsPilot AI",
+  "description": "AI agent studio to generate YouTube Shorts scripts, voiceovers, vertical 9:16 videos, titles, descriptions, hashtags, and upload directly to YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
